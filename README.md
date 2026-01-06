@@ -28,5 +28,3 @@ Result: the cooker starts, but it **doesn’t process any mod files**.
 ## 🔗 Reference
 
 - Patch notes (manual reading): https://steamdb.info/patchnotes/21226311/
-
-SteamDB may require a browser (it can block automated access with CAPTCHA/403).
